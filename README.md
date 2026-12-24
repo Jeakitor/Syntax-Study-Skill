@@ -74,7 +74,7 @@ The skill keeps a small `.study/progress.md` file in the project you're studying
 
 This is an early version currently and in small tests against the same assistant without the skill, the explanations were similar in quality. The clearest difference was in the actual tutoring: ending with a question that makes you think, and giving hints before answers and essentially helping you *study* the code.
 
-Each test ran only once, the Baby and Senior levels were added afterwards and haven't been tested this way, and nobody has yet measured whether students learn more with the skill (dont worry, im working on that) . AI explanations can also be wrong. The skill gives file and line references so you can check them yourself.
+Each test ran only once. The Baby and Senior levels were added later and have been tried on one real project, without a comparison. Nobody has yet measured whether students learn more with the skill (dont worry, im working on that) . AI explanations can also be wrong. The skill gives file and line references so you can check them yourself.
 
 ## Contributing
 

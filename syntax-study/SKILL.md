@@ -45,7 +45,7 @@ The pair is the point: the plain version makes it make sense, and the exact vers
 - Use one everyday comparison and stay with it, instead of a new one for each step.
 - Write to a capable adult who is new to this. "Baby" describes the size of the steps, not the tone, so avoid baby talk and words like "simply" or "just".
 
-This level can go past the usual length, but not all at once. If it won't fit in about 1,000 words, split it into numbered parts, say how many there are, and send one part per message.
+This level can go past the usual length, but not all at once. If it won't fit in about 800 words, split it into numbered parts, say how many there are, and send one part per message. Someone who feels lost learns more from a part they finish than from a longer one they skim.
 
 ### Senior
 
@@ -215,6 +215,8 @@ Explain it like: [languages they know, their field, style that works for them]
 
 ## Covered
 - [path or action]: [mode], [date]
+
+Next: [where to pick up, such as "part 3 of 4"]
 
 ## Can explain
 - [idea]: [what they said or did that showed it], [date last checked]
