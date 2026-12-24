@@ -1,0 +1,8 @@
+# local test runs
+syntax-study-workspace/
+
+# study notes and system files
+.study/
+.claude/
+.DS_Store
+Thumbs.db
