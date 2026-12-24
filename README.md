@@ -1,6 +1,6 @@
 # Syntax Study
 
-**A skill that turns your AI assistant into a code tutor, so you understand the project instead of only running it.**
+*A skill that turns your AI assistant into a code tutor, so you understand the project instead of only running it.*
 
 AI makes it easy to build things you can't explain, like no joke. Syntax Study helps you catch up and understand: it breaks down a codebase, then checks that you followed it. When you get something wrong, it points you to the right lines and lets you try again before it gives you the answer.
 
@@ -74,11 +74,12 @@ The skill keeps a small `.study/progress.md` file in the project you're studying
 
 This is an early version currently and in small tests against the same assistant without the skill, the explanations were similar in quality. The clearest difference was in the actual tutoring: ending with a question that makes you think, and giving hints before answers and essentially helping you *study* the code.
 
-Each test ran only once. The Baby and Senior levels were added later and have been tried on one real project, without a comparison. Nobody has yet measured whether students learn more with the skill (dont worry, im working on that) . AI explanations can also be wrong. The skill gives file and line references so you can check them yourself.
+Each test ran only once. The Baby and Senior levels were added later and have been tried on one real project, without a comparison. *Nobody has yet measured whether students learn more with the skill (dont worry, im working on that)* . Always keep in mind that AI explanations can also be wrong. The skill gives file and line references so you can check them yourself!
 
 ## Contributing
 
-If an explanation confused you, was wrong or went on too long, please open an issue. Include what you asked, the mode or level, and what would have helped. Leave out any private code.
+If an explanation confused you, was wrong or went on too long, please open an issue. Include what you asked, the mode or level, and what would have helped.
+**LEAVE OUT ANY PRIVATE CODE!!!**
 
 ## License
 
