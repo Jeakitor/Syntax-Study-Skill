@@ -43,17 +43,17 @@ See the [sample session](sample-session.md) for examples of the original four mo
 macOS, Linux or Git Bash:
 
 ```bash
-git clone https://github.com/Jeakitor/syntax-study.git
+git clone https://github.com/Jeakitor/Syntax-Study-Skill.git
 mkdir -p ~/.claude/skills
-cp -r syntax-study/syntax-study ~/.claude/skills/
+cp -r Syntax-Study-Skill/syntax-study ~/.claude/skills/
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/Jeakitor/syntax-study.git
+git clone https://github.com/Jeakitor/Syntax-Study-Skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills"
-Copy-Item -Recurse -Force syntax-study\syntax-study "$HOME\.claude\skills\"
+Copy-Item -Recurse -Force Syntax-Study-Skill\syntax-study "$HOME\.claude\skills\"
 ```
 
 Start a new session in the project you want to study and say "explain this repo". You can also type `/syntax-study`.
