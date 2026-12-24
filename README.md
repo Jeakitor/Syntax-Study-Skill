@@ -2,7 +2,7 @@
 
 **A skill that turns your AI assistant into a code tutor, so you understand the project instead of only running it.**
 
-AI makes it easy to build things you can't explain. Syntax Study helps you catch up: it breaks down a codebase, then checks that you followed it. When you get something wrong, it points you to the right lines and lets you try again before it gives you the answer.
+AI makes it easy to build things you can't explain, like no joke. Syntax Study helps you catch up and understand: it breaks down a codebase, then checks that you followed it. When you get something wrong, it points you to the right lines and lets you try again before it gives you the answer.
 
 This reply is from one of our tests. The student's answer was scripted, and the question was how an app knows who's logged in:
 
@@ -12,7 +12,7 @@ This reply is from one of our tests. The student's answer was scripted, and the 
 >
 > What is `get_user()` using to work out who you are, and where in `login()` did that get set?
 
-Without the skill, the same assistant explained the full answer straight away.
+Without the skill, the same assistant explained the full answer straight away!
 
 ## What it does
 
@@ -20,7 +20,7 @@ Ask in your own words. You don't need to remember the mode names.
 
 | Mode | What you get | Try saying |
 |---|---|---|
-| **Map** | The big picture and what to read first | "Explain this repo, I don't know where to start" |
+| **Map** | The big picture and what to read first | "Explain this repo, Idk where to start" |
 | **Zoom** | One folder, file or function in depth | "What does `src/auth` do?" |
 | **Trace** | One action followed through the code, showing the data at each step | "What happens when I click login?" |
 | **Changes** | What an AI or a commit just changed, and what it could break | "What did my AI just change?" |
@@ -72,9 +72,9 @@ The skill keeps a small `.study/progress.md` file in the project you're studying
 
 ## How well does it work?
 
-This is an early version. In small tests against the same assistant without the skill, the explanations were similar in quality. The clearest difference was in tutoring: ending with a question that makes you think, and giving hints before answers.
+This is an early version currently and in small tests against the same assistant without the skill, the explanations were similar in quality. The clearest difference was in the actual tutoring: ending with a question that makes you think, and giving hints before answers and essentially helping you *study* the code.
 
-Each test ran only once, the Baby and Senior levels were added afterwards and haven't been tested this way, and nobody has yet measured whether students learn more with the skill. AI explanations can also be wrong. The skill gives file and line references so you can check them yourself.
+Each test ran only once, the Baby and Senior levels were added afterwards and haven't been tested this way, and nobody has yet measured whether students learn more with the skill (dont worry, im working on that) . AI explanations can also be wrong. The skill gives file and line references so you can check them yourself.
 
 ## Contributing
 
